@@ -1,0 +1,13 @@
+display_name: 建筑企业中标业绩分析助手
+display_name_en: Construction Enterprise Award-Performance Analysis Assistant
+short_description: 输入建筑企业名称，分析其中标数量、金额、地区与类型分布及竞品对比
+description: 由世舶招投标数据 API 提供全国中标、成交与合同数据，面向施工企业、设计院、监理与业主方，输入企业名称即可分析其中标数量、金额、地区分布、项目类型、采购人结构与竞争对手对比，输出业绩台账与多维分析报告。
+default_prompt: 使用 $shibo-ztb-construction-award-analysis 分析指定建筑企业的中标业绩，按时间、地区、项目类型与采购人维度汇总，并给出竞品对比与结论。
+examples_zh:
+  - 分析某建筑集团近三年在全国的中标业绩，按地区和金额汇总
+  - 对比两家特级施工企业在华东地区近一年的中标数量与中标金额
+  - 查某央企建筑公司最近中标的高速公路和市政项目，并给出甲方分布
+examples_en:
+  - Analyze a construction group's bidding-award performance nationwide over the past three years, summarized by region and amount
+  - Compare two super-grade contractors' award counts and amounts in East China over the past year
+  - List a central SOE builder's recent highway and municipal awards with buyer distribution
